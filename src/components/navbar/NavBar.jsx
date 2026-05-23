@@ -14,7 +14,7 @@ export default function Navbar() {
   ];
 
   return (
-    <div className="navbar bg-base-100 shadow-sm px-4 md:px-8 border-b border-base-200">
+    <div className="navbar bg-base-100 shadow-sm px-4 md:px-8 border-b border-base-200 text-stone-200">
       
       <div className="navbar-start">
         <div className="dropdown">

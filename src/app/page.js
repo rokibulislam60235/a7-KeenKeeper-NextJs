@@ -1,13 +1,16 @@
 import Image from "next/image";
+import HeroBannerPage from "./herobanner/page";
+import KinshipPage from "./kinships/page";
 
 export default function Home() {
   return (
     <div>
       <main>
-        <h1 className="text-4xl font-bold text-center mt-10">
-          Welcome to My Next.js App!
+        
+          <HeroBannerPage/>
+          <KinshipPage/>
           
-        </h1>
+        
       </main>
     </div>
   );
